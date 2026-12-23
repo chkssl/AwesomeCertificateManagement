@@ -31,6 +31,7 @@ In 2026, the industry officially shifted to a **200-day maximum certificate life
 * [Lego](https://github.com/go-acme/lego) - A Let's Encrypt client and ACME library written in Go.
 * [acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script implementing ACME client protocol.
 * [Step-ca](https://github.com/smallstep/certificates) - A private CA and PKI toolset for internal service-to-service encryption (mTLS).
+* [trstctl](https://github.com/ctlplne/trstctl) - Automates certificate issuance, renewal and deployment, and checks which certificate a supported TLS endpoint serves after rollout.
 
 ## Discovery & Inventory
 *Find the "shadow" certificates and forgotten subdomains across your infrastructure.*
